@@ -1,0 +1,40 @@
+{
+  "month_end": "2026-11-30",
+  "decided_at": "2026-12-01T23:07:53.177933+00:00",
+  "fill_date": "2026-12-02",
+  "fill_lag_sessions": 1,
+  "trend_on": {
+    "SPY": true,
+    "QQQ": false,
+    "IWM": false,
+    "EFA": false,
+    "EEM": false,
+    "TLT": false,
+    "IEF": false,
+    "GLD": false,
+    "VNQ": true
+  },
+  "target_weights": {
+    "SPY": 0.25,
+    "QQQ": 0.0,
+    "IWM": 0.0,
+    "EFA": 0.0,
+    "EEM": 0.0,
+    "TLT": 0.0,
+    "IEF": 0.0,
+    "GLD": 0.0,
+    "VNQ": 0.25
+  },
+  "equity_estimate": 100000.0,
+  "prices": {
+    "SPY": 739.0499877929688,
+    "QQQ": 670.010009765625,
+    "IWM": 275.5199890136719,
+    "EFA": 101.0,
+    "EEM": 60.41999816894531,
+    "TLT": 79.87999725341797,
+    "IEF": 90.5199966430664,
+    "GLD": 330.6199951171875,
+    "VNQ": 94.9800033569336
+  }
+}
