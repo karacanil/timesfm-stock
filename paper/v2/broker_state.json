@@ -1,31 +1,13 @@
 {
-  "cash": 100000.0,
-  "positions": {},
-  "pending": [
-    {
-      "client_order_id": "tp-v2-2026-11-30-SPY",
-      "symbol": "SPY",
-      "side": "buy",
-      "qty": 33,
-      "type": "market",
-      "time_in_force": "opg",
-      "reference_price": 739.0499877929688,
-      "fill_date": "2026-12-02"
-    },
-    {
-      "client_order_id": "tp-v2-2026-11-30-VNQ",
-      "symbol": "VNQ",
-      "side": "buy",
-      "qty": 257,
-      "type": "market",
-      "time_in_force": "opg",
-      "reference_price": 94.9800033569336,
-      "fill_date": "2026-12-02"
-    }
-  ],
+  "cash": 51147.8542229498,
+  "positions": {
+    "SPY": 33,
+    "VNQ": 257
+  },
+  "pending": [],
   "known_ids": [
     "tp-v2-2026-11-30-SPY",
     "tp-v2-2026-11-30-VNQ"
   ],
-  "processed_through": "2026-12-01"
+  "processed_through": "2026-12-02"
 }
