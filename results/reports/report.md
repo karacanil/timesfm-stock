@@ -1,19 +1,19 @@
 # TimesFM 3.0 forward test
 
-Frozen forecast origins: **22**. Pending ticker/date outcomes: **120**. Split exclusions: **0**.
+Frozen forecast origins: **22**. Pending ticker/date outcomes: **80**. Split exclusions: **0**.
 
 Errors are normalized by the price at the forecast origin. Baseline predicts that price at every horizon. Positive skill means lower MAE than the baseline. Coverage measures the q10–q90 interval (nominal 80%).
 
 | Mode | Horizon (sessions) | N | MAE % | Baseline MAE % | Skill % | Direction % | Coverage % |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| multivariate | all | 3400 | 6.102 | 5.264 | -15.91 | 41.2 | 65.3 |
+| multivariate | all | 3440 | 6.124 | 5.271 | -16.19 | 41.4 | 65.3 |
 | multivariate | 1 | 176 | 1.647 | 1.616 | -1.94 | 53.4 | 71.6 |
 | multivariate | 5 | 176 | 3.772 | 3.320 | -13.59 | 40.3 | 76.1 |
-| multivariate | 20 | 136 | 9.873 | 8.636 | -14.32 | 35.3 | 52.9 |
-| univariate | all | 3400 | 6.221 | 5.264 | -18.17 | 41.6 | 63.5 |
+| multivariate | 20 | 144 | 9.850 | 8.589 | -14.68 | 36.1 | 52.8 |
+| univariate | all | 3440 | 6.239 | 5.271 | -18.37 | 41.8 | 63.5 |
 | univariate | 1 | 176 | 1.676 | 1.616 | -3.69 | 48.9 | 71.0 |
 | univariate | 5 | 176 | 3.795 | 3.320 | -14.30 | 44.9 | 72.2 |
-| univariate | 20 | 136 | 10.180 | 8.636 | -17.87 | 38.2 | 54.4 |
+| univariate | 20 | 144 | 10.132 | 8.589 | -17.96 | 38.9 | 54.2 |
 
 N counts ticker/origin/target outcomes, not independent observations. Daily forecasts overlap; one month provides descriptive evidence, not proof of a persistent trading advantage. Direction compares movement from the origin, including exact zero-move ties. Prices are Yahoo Close, not dividend-adjusted total returns. First-observed actuals are frozen; provider corrections may differ later.
 
