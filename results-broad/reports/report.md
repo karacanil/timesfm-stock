@@ -1,19 +1,19 @@
 # TimesFM 3.0 forward test
 
-Frozen forecast origins: **22**. Pending ticker/date outcomes: **22**. Split exclusions: **0**.
+Frozen forecast origins: **22**. Pending ticker/date outcomes: **0**. Split exclusions: **0**.
 
 Errors are normalized by the price at the forecast origin. Baseline predicts that price at every horizon. Positive skill means lower MAE than the baseline. Coverage measures the q10–q90 interval (nominal 80%).
 
 | Mode | Horizon (sessions) | N | MAE % | Baseline MAE % | Skill % | Direction % | Coverage % |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| multivariate | all | 9658 | 4.980 | 4.650 | -7.10 | 46.2 | 75.4 |
+| multivariate | all | 9680 | 4.982 | 4.652 | -7.10 | 46.2 | 75.4 |
 | multivariate | 1 | 484 | 1.712 | 1.660 | -3.13 | 47.9 | 73.8 |
 | multivariate | 5 | 484 | 3.600 | 3.463 | -3.96 | 43.6 | 77.5 |
-| multivariate | 20 | 462 | 6.919 | 6.207 | -11.46 | 43.9 | 73.6 |
-| univariate | all | 9658 | 5.022 | 4.650 | -8.01 | 49.3 | 70.4 |
+| multivariate | 20 | 484 | 6.879 | 6.187 | -11.18 | 45.0 | 74.4 |
+| univariate | all | 9680 | 5.027 | 4.652 | -8.04 | 49.3 | 70.4 |
 | univariate | 1 | 484 | 1.701 | 1.660 | -2.43 | 47.3 | 73.3 |
 | univariate | 5 | 484 | 3.664 | 3.463 | -5.82 | 49.6 | 72.7 |
-| univariate | 20 | 462 | 6.934 | 6.207 | -11.71 | 47.2 | 69.0 |
+| univariate | 20 | 484 | 6.933 | 6.187 | -12.04 | 47.3 | 69.8 |
 
 ## Sector diagnostics (5-session horizon)
 
