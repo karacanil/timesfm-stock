@@ -1,5 +1,5 @@
 {
-  "cash": 51147.8542229498,
+  "cash": 51224.9752229498,
   "positions": {
     "SPY": 33,
     "VNQ": 257
@@ -9,5 +9,5 @@
     "tp-v2-2026-11-30-SPY",
     "tp-v2-2026-11-30-VNQ"
   ],
-  "processed_through": "2026-12-17"
+  "processed_through": "2026-12-18"
 }
